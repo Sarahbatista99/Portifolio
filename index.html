@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfólio Pessoal</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <h2>Portfólio Pessoal</h2>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#sobre">Sobre mim</a></li>
+                <li><a href="#formacao">Formação</a></li>
+                <li><a href="#projetos">Projetos</a></li>
+                <li><a href="#contato">Contato</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="home" class="hero">
+            <img src="https://wallpapers.com/images/high/tech-pictures-1680-x-1050-ejalk6y84bkmooii.webp" alt="Imagem de tecnologia" class="hero-image">
+            <div class="hero-overlay"></div>
+            <div class="hero-content">
+                <h1 class="hero-title">Olá! Eu sou Sarah Batista</h1>
+                <p class="hero-subtitle">Desenvolvedora em formação | Apaixonada por Tecnologia</p>
+                <button class="cta-button" onclick="document.getElementById('sobre').scrollIntoView({behavior: 'smooth'}); document.getElementById('sobre').classList.remove('hidden');">Explorar Meu Trabalho</button>
+            </div>
+            <div class="scroll-indicator">
+                <span></span>
+            </div>
+        </section>
+
+        <section id="sobre" class="hidden">
+            <h1>Sobre mim</h1>
+            <p>Olá! Meu nome é Sarah Batista sou uma desenvolvedora iniciante apaixonada por tecnologia e no momento estou cursando ciências da computação na UNINTER(escola superior politecnica) .</p>
+            <p> Gosto de aprender novas técnicas de design e programação, e este portifólio mostra alguns dos meus projetos e formas de contato.</p>
+            <p>>Fique à vontade para explorar e conhecer mais sobre mim!</p>
+            <a href="https://github.com/Sarahbatista99?tab=repositories" target="_blank" class="github-link">
+                <svg class="github-icon" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.6.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v 3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/>
+                </svg>
+            </a>
+        </section>
+
+        <section id="formacao" class="hidden">
+            <h1>Formação</h1>
+            <p>No momento estou cursando ciências da computação na UNINTER com previsão de formação em dezembro de 2028.</p>
+            <br>
+            <p>Já participei de bootcamps e workshops de programação, estou estudando constantemente para me tornar uma desenvolvedora mais competente.</p>
+            <br>
+            <p>Atualmente estou estudando inglês, meu nível no momento é A2.</p>
+        </section>
+
+        <section id="projetos" class="hidden">
+            <h1>Projetos</h1>
+            <h2>Desafio Sudoku DIO</h2>
+            <p>Projeto desenvolvido em Java com o objetivo de praticar lógica de programação e manipulação de estruturas de dados através da criação de um jogo Sudoku.</p>
+            <p>Tecnologias utilizadas: Java e Programação Orientada a Objetos.</p>
+            <a href="https://github.com/Sarahbatista99/Desafio-Iphone/tree/main/src" target="_blank">Ver Projeto</a>
+            <br><br>
+
+            <h2>Desafio Banco Digital</h2>
+            <p>Aplicação desenvolvida em Java simulando operações de um banco digital, incluindo funcionalidades de conta corrente, saque, depósito e transferência.</p>
+            <p>Projeto criado para praticar Programação Orientada a Objetos.</p>
+            <a href="https://github.com/Sarahbatista99/Desafio-banco-Digital/tree/main/src" target="_blank">Ver Projeto</a>
+            <br><br>
+
+            <h2>Desafio Controle de Fluxo</h2>
+            <p>Projeto em Java focado na prática de estruturas de repetição, condicionais e controle de fluxo da linguagem.</p>
+            <p>Exercício desenvolvido durante estudos de lógica de programação.</p>
+            <a href="https://github.com/Sarahbatista99/DesafioControleFluxo/tree/main/src" target="_blank">Ver Projeto</a>
+            <br><br>
+
+            <h2>DIO Lab Open Source</h2>
+            <p>Projeto colaborativo voltado para prática de Git e GitHub, incluindo versionamento de código e contribuição em projetos open source.</p>
+            <a href="https://github.com/Sarahbatista99/dio-lab-open-source" target="_blank">Ver Projeto</a>
+            <br><br>
+
+            <h2>Desafio iPhone - Java</h2>
+            <p>Projeto desenvolvido em Java com o objetivo de simular funcionalidades de um iPhone, incluindo reprodutor musical, aparelho telefônico e navegador de internet.</p>
+            <p>O projeto foi desenvolvido utilizando conceitos de Programação Orientada a Objetos, interfaces e organização de classes.</p>
+            <a href="https://github.com/Sarahbatista99/Desafio-Iphone/tree/main/src" target="_blank">Ver Projeto</a>
+        </section>
+
+    </p>
+
+    <a href="https://github.com/Sarahbatista99/Desafio-Iphone/tree/main/src" target="_blank">
+    </a>
+
+    
+        </section>
+
+        <section id="contato" class="hidden">
+            <h1>Contato</h1>
+            <p>Entre em contato comigo através das informações abaixo.</p>
+            <form id="formulario">
+                <input type="text" id="nome" name="nome" placeholder="Nome completo" required>
+                <input type="email" id="email" name="email" placeholder="Email" required>
+                <textarea id="mensagem" name="mensagem" placeholder="Digite sua mensagem" required></textarea>
+                <button type="submit">Enviar</button>
+            </form>
+            <p id="resultado"></p>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
